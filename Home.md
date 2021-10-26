@@ -12,7 +12,7 @@ key = 'name'
 This is a string. Used for identification.
 #### Display Name
 key = 'displayName'
-This is an object. Displayed at the top of an inventory screen.
+This is an object. Displayed at the top of an inventory screen. Visit [here](https://minecraft.tools/en/json_text.php) for help creating text.
 #### Rows
 key = 'rows'
 This is an int. Must be between 1 and 6 (includes 1 and 6).
