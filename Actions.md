@@ -10,6 +10,7 @@ Can be one of 'command', 'give', 'open', 'sound', 'allmessage', 'multimessage', 
 ## Type Specific
 Depending on the type, there are additional requirements. Note: references to "player" means the player that clicked the action item.
 ### Command
+This executes a command.  
 An action with type 'command' must have:
 > #### Command
 > key = 'command'  
@@ -22,16 +23,19 @@ An action with type 'command' must have:
 > This is a boolean. This determines whether the player should be temporarily given op to execute the command (true) or if the command should throw an 
 > error if the player is not an op and the command requires it (false). If true, when the command is finished the player will be deopped (if they weren't previously opped).
 ### Give
+This gives the player items.  
 An action with type 'give' must have:
 > #### Item Stack
 > key = 'itemStack'  
 > This is a string. This is an item stack in snbt format.
 ### Open
+This opens an action inventory for the player.  
 An action with type 'open' must have:
 > #### Name
 > key = 'name'  
 > This is a string. This is the name of the action inventory to open.
 ### Sound
+This makes a sound when clicked.  
 An action with type 'sound' must have:
 > #### Sound
 > key = 'sound'  
@@ -43,6 +47,7 @@ An action with type 'sound' must have:
 > key = 'volume'  
 > This is a float. This is the volume of the sound.
 ### All Message
+This broadcasts a message to all players.  
 An action with type 'allMessage' must have:
 > #### Message
 > key = 'msg'  
@@ -51,6 +56,7 @@ An action with type 'allMessage' must have:
 > key = 'fromServer'  
 > This is a boolean. This determines whether the message should be sent from the server (true) or from the player (false).
 ### Multi Message
+This sends a message to multiple players.  
 An action with type 'multiMessage' must have:
 > #### Message
 > key = 'msg'  
@@ -62,6 +68,7 @@ An action with type 'multiMessage' must have:
 > key = 'to'  
 > This is an array of strings. These are the uuids of the players to send the message to.
 ### Single Message
+This sends a message to a single player.  
 An action with type 'singleMessage' must have:
 > #### Message
 > key = 'msg'  
@@ -73,6 +80,7 @@ An action with type 'singleMessage' must have:
 > key = 'to'  
 > This is a string. This is the uuid of the player to send the message to.
 ### Player Message
+This sends a message to the player that clicked the action item.  
 An action with type 'playerMessage' must have:
 > #### Message
 > key = 'msg'  
@@ -81,6 +89,7 @@ An action with type 'playerMessage' must have:
 > key = 'fromServer'  
 > This is a boolean. This determines whether the message should be sent from the server (true) or from the nil_uuid (false).
 ### Server Message
+This sends a message to the server/logs a message.  
 An action with type 'serverMessage' must have:
 > #### Message
 > key = 'msg'  
