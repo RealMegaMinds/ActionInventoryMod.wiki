@@ -1,0 +1,1 @@
+When a sign with "[ActionInventory]" in the top line and the name of an action inventory in the second line is attacked, it drops a special sign. When used on another sign, it will add a click event to that sign that opens the action inventory specified by the first sign.
