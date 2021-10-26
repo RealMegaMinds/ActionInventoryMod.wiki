@@ -8,17 +8,17 @@ Action inventories are created using the json format. Action inventory files sho
 
 An action inventory is composed of the following:
 #### Name
-key = 'name'
+key = 'name'  
 This is a string. Used for identification.
 #### Display Name
-key = 'displayName'
+key = 'displayName'  
 This is an object. Displayed at the top of an inventory screen. Visit [here](https://minecraft.tools/en/json_text.php) for help creating text.
 #### Rows
-key = 'rows'
+key = 'rows'  
 This is an int. Must be between 1 and 6 (includes 1 and 6).
 #### Openers
-key = 'openers'
-This is an array of objects. See Opener page for more information.
+key = 'openers'  
+This is an array of objects. See [[Openers]] page for more information.
 #### Items
-key = 'items'
-This is an array of objects. See Item page for more information.
+key = 'items'  
+This is an array of objects. See [[Items]] page for more information.
