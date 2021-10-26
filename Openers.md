@@ -1,17 +1,18 @@
 # Openers
 ***
-Openers are what allow you to actually open up action inventories. There are five things that can trigger an opener: use item, use/attack block, use/attack entity, command, and special signs.
+Openers are what allow you to actually open up action inventories. There are five things that can trigger an opener: use item, use/attack block, and use/attack entity.
 
 Openers are represented by a json object. All openers have:
 #### Type
 key = 'type'  
-Can be one of 'name', 'tag', 'nbt', 'pos', 'type', 'uuid', 'team', or 'boolean'.
+Can be one of 'name', 'tag', 'nbt', 'pos', 'type', 'uuid', and 'team'.
 #### ClickType
 key = 'clickType'  
 Can be one of 'attack' or 'use'.
 #### What
 key = 'what'  
-Can be one of 'block', 'blockentity', 'itemstack', 'entity', 'command', 'inventoryclick', or 'sign'. (Not all types support all whats)
+Can be one of 'block', 'blockentity', 'itemstack', or 'entity'. (Not all types support all whats)  
+'block' and 'blockentity' are used when a block is attacked or used. 'itemstack' is used when an item is used. 'entity' is used when an entity is attacked or used.
 
 ## Type Specific
 Depending on the type, there are additional requirements.
@@ -70,10 +71,3 @@ An opener of type 'team' must have:
 > #### Team Name
 > key = 'teamName'  
 > This a string. This is the name of the team to check.
-### Boolean
-supported whats: 'command', 'sign', 'inventoryclick'  
-('command' and 'inventoryclick' do not use a 'clicktype')  
-An opener of type 'boolean' must have:
-> #### Is Allowed
-> key = 'isAllowed'  
-> This is a boolean. This determines whether the action (given by what) is allowed (true) or not (false).
