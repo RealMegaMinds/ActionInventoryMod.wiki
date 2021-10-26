@@ -1,6 +1,6 @@
 # Items
 ***
-Action items are what actually do things in an action inventory. Action items are displayed as itemstacks. Action items can have requirements for viewing/using and actions that occur when clicked.
+Action items are what actually do things in an action inventory. Action items are displayed as itemstacks. Action items can have requirements for viewing/using and actions that occur when clicked. ALL requirements must be met for actions to be executed.
 
 Action items are represented by a json object. All action items have:
 #### Slot
