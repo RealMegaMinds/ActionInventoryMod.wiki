@@ -15,19 +15,3 @@ This is an array of objects. See [[Requirements]] page for more information.
 #### Actions
 key = 'actions'  
 This is an array of objects. See [[Actions]] page for more information.
-
-
-
-
-
-
-
-
-
-
-
-
-MOVE TO ACTIONS PAGE
-#### Type
-key = 'type'  
-Can be one of 'command', 'give', 'open', 'sound', 'allmessage', 'multimessage', 'playermessage', 'servermessage', and 'singlemessage'.
