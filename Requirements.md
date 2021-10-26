@@ -13,6 +13,7 @@ Can be one of 'view' or 'click'.
 ## Type Specific
 Depending on the type, there are additional requirements.
 ### XP
+This requirement looks a players experience level.  
 A requirement with type 'xp' must have:
 > #### Required Cost
 > key = 'requiredCost'  
