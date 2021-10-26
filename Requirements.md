@@ -5,7 +5,7 @@ Requirements are what determine whether a player is able to view or click on an 
 Requirements are represented by a json object. All requirements have:
 #### Type
 key = 'type'  
-Can be one of 'xp'.
+Can be one of 'xp'. (More types planned soon!)
 #### When
 key = 'when'  
 Can be one of 'view' or 'click'.
