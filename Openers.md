@@ -5,7 +5,7 @@ Openers are what allow you to actually open up action inventories. There are fiv
 Openers are represented by a json object. All openers have:
 #### Type
 key = 'type'  
-Can be one of 'name', 'tag', 'nbt', 'pos', 'type', 'uuid', and 'team'.
+Can be one of 'name', 'tag', 'nbt', 'pos', 'identifier', 'uuid', and 'team'.
 #### ClickType
 key = 'clickType'  
 Can be one of 'attack' or 'use'.
@@ -53,12 +53,12 @@ An opener with type 'pos' must have:
 > #### Pos
 > key = 'pos'  
 > This is an array. Should contain three ints which are the x, y, and z components of the position.
-### Type
-supported whats: 'blockentity', and 'entity'  
-An opener with type 'type' must have:
-> #### Type
-> key = 'type'  
-> This is a string. This is the identifier of the type to check.
+### Identifier
+supported whats: 'block', 'blockentity', 'entity', and 'itemstack'  
+An opener with type 'identifier' must have:
+> #### ID
+> key = 'id'  
+> This is a string. This is the identifier to check. For block entities and entities this is the identifier of their type. For an item stack this is the identifier of its item.
 ### UUID
 supported whats: 'entity'  
 An opener of type 'uuid' must have:
