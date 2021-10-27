@@ -27,7 +27,17 @@ This gives the player items.
 An action with type 'give' must have:
 > #### Item Stack
 > key = 'itemStack'  
-> This is a string. This is an item stack in snbt format.
+> This is an object. This is the item stack to give the player.
+> Contains:
+> > #### Item
+> > key = 'item'  
+> > This is a string. This is the identifier of this item stack's item.
+> > #### Count
+> > key = 'count'  
+> > This is an int. This is the number of items this item stack has.
+> > #### NBT
+> > key = 'nbt'  
+> > This is a string. This is the item stack's custom nbt in snbt format.
 ### Open
 This opens an action inventory for the player.  
 An action with type 'open' must have:
