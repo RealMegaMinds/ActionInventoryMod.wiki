@@ -1,9 +1,3 @@
-# Welcome to the Action Inventory Mod wiki!
-
-***
-### Action Inventory
-The base of this mod are action inventories. Action inventories are displayed the same as regular inventories. When an item inside of an action inventory is clicked, certain things will happen.
-
 Action inventories are created using the json format. Action inventory files should be placed inside of a folder called "action inventories" within the Minecraft world save directory. (/reload also reloads Action inventories)
 
 An action inventory is composed of the following:
