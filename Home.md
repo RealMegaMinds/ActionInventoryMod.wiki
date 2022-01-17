@@ -1,0 +1,1 @@
+Welcome to action inventory mod wiki!
