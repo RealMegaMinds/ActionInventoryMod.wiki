@@ -27,7 +27,7 @@ Specifies how fast long an item stack is shown before changing. This is an integ
 Whether the displayed stack should be chosen randomly or go in order. This is a boolean.
 
 ## Items (defaults to a single empty item stack)
-These are the items that can be displayed. This is an array of objects. See [[Items v3]].
+These are the items that can be displayed. This is an array of objects. See [[Common Types v3]].
 
 ## Action (defaults to no action)
 This is the action to execute when clicked. This is an object. See [[Actions v3]].
