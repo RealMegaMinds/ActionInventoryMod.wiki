@@ -15,7 +15,7 @@ It looks like:
 ```
 
 ## Type (required)
-Specifies the type of the slot element. This should be "Animated".
+Specifies the type of the slot element. This should be `"Animated"`.
 
 ## Index (defaults to the index of the next open slot)
 Which slot of the inventory the element should display in. Each slot element in an inventory should have a different index. This is an integer.
