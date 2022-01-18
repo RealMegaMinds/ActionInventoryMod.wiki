@@ -1,6 +1,11 @@
+## Also checkout:
+* [[Common Types v3]]
+* [[Config v3]]
+* [[Examples v3]]
+
 ## Action Inventory Builders
 
-Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories created on demand by the builders that you provide. Action inventory builders are created using the json format. Check out [[Config v3]] for where to place them.
+Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories created on demand by the builders that you provide. Action inventory builders are created using the json format.
 
 Builders are loaded when a server starts and when the command `/actioninventory reload` is used.
 
@@ -15,7 +20,6 @@ An action inventory builder looks like:
   "elements": []
 }
 ```
-### Check out [[Common Types v3]] for some common objects.
 
 ## Type (required)
 This controls how the inventory is displayed. This is an identifier of a screen handler type. Vanilla Minecraft has:
