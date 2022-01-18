@@ -19,7 +19,7 @@ Specifies the type of the slot element. This should be "Normal".
 Which slot of the inventory the element should display in. Each slot element in an inventory should have a different index. This is an integer.
 
 ## Item (defaults to an empty item stack)
-This is the item that is displayed. This is an object. See [[Items v3]].
+This is the item that is displayed. This is an object. See [[Common Types v3]].
 
 ## Action (defaults to no action)
 This is the action to execute when clicked. This is an object. See [[Actions v3]].
