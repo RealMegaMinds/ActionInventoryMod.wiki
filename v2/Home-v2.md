@@ -24,7 +24,7 @@ Default = false
 This is a boolean. This determines whether this inventory can be opened when an action item is clicked (false) or not (true).
 #### Openers
 key = 'openers'  
-This is an array of objects. See [[Openers]] page for more information.
+This is an array of objects. See [[Openers v2]] page for more information.
 #### Items
 key = 'items'  
-This is an array of objects. See [[Items]] page for more information.
+This is an array of objects. See [[Items v2]] page for more information.
