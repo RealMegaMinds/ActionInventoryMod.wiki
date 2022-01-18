@@ -14,7 +14,7 @@ They look like:
 (common fields are specified in [[Actions v3]])
 
 ## Message (defaults to empty text)
-This is the message that is sent. This is a text object.
+This is the message that is sent. This is a text object. See [[Common Types v3]].
 
 ## Sender (defaults to the player that clicked)
 This is the person who the message is from. This is a UUID. See [[Common Types v3]].
