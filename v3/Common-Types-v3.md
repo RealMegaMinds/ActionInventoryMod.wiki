@@ -9,3 +9,6 @@ This is a string. Dashes can be used but are not required.
 
 ## Text
 Use a string for unformatted text. Use an object for formatted text. Visit [here](https://minecraft.tools/en/json_text.php) for help creating text.
+
+## Item Stack
+This is an object. TODO Finish
