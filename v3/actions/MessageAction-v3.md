@@ -1,5 +1,5 @@
 ## Message Action
-Message actions send messages to players.
+Message actions send messages to players. They can also be used for logging.
 
 They look like:
 ```
@@ -17,16 +17,17 @@ They look like:
 This is the message that is sent. This is a text object.
 
 ## Sender (defaults to the player that clicked)
-This is the person who the message is from. This is a UUID.
+This is the person who the message is from. This is a UUID. See [[Common Types v3]].
 
 ## Receivers (defaults to broadcast)
-These are the people that will receive the message. If the array is empty, it will be broadcast to all players. A null in the array is replaced with the UUID of the player that clicked on it. Use the nil UUID for logging to the server. This is an array of UUIDs.
+These are the people that will receive the message. If the array is empty, it will be broadcast to all players. A null in the array is replaced with the UUID of the player that clicked on it. Use the nil UUID for logging to the server. This is an array of UUIDs. See [[Common Types v3]].
 
-## Message Type (defaults to CHAT)
+## Message Type (defaults to `"CHAT"`)
 This is the type of the message. This is a string.
 <details>
 <summary>Types</summary>
-* CHAT
-* SYSTEM
-* GAME_INFO
+
+* `"CHAT"`
+* `"SYSTEM"`
+* `"GAME_INFO"`
 </details>
