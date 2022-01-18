@@ -21,7 +21,7 @@ Contains:
 > This is a string. This is the item stack's custom nbt in snbt format.
 #### Requirements
 key = 'requirements'  
-This is an array of objects. See [[Requirements]] page for more information.
+This is an array of objects. See [[Requirements v2]] page for more information.
 #### Actions
 key = 'actions'  
-This is an array of objects. See [[Actions]] page for more information.
+This is an array of objects. See [[Actions v2]] page for more information.
