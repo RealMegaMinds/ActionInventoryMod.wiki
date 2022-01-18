@@ -11,4 +11,4 @@ They look like:
 (common fields are specified in [[Actions v3]])
 
 ## Items To Give (defaults to nothing)
-These are the items that are given to the player. This is an array of objects. See [[Items v3]].
+These are the items that are given to the player. This is an array of objects. See [[Common Types v3]].
