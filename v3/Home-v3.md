@@ -65,4 +65,4 @@ Whether the player's inventory slots should be included in the gui. Including a 
 Whether the player is able to move things in their inventory. This is automatically set to true if includePlayer is true. This is a boolean.
 
 ## Elements (defaults to no elements)
-These are the elements of the inventory. These are what actually do stuff. This is an array of objects. See [[Elements v3]] for how to create them.
+These are the elements of the inventory. These are what actually do stuff. This is an array of objects. See [[Elements v3]].
