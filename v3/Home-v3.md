@@ -26,30 +26,30 @@ This controls how the inventory is displayed. This is an identifier of a screen 
 <details>
 <summary>Types</summary>
 
-* `generic_9x1`
-* `generic_9x2`
-* `generic_9x3`
-* `generic_9x4`
-* `generic_9x5`
-* `generic_9x6`
-* `generic_3x3`
-* `anvil`
-* `beacon`
-* `blast_furnace`
-* `brewing_stand`
-* `crafting`
-* `enchantment`
-* `furnace`
-* `grindstone`
-* `hopper`
-* `lectern`
-* `loom`
-* `merchant`
-* `shulker_box`
-* `smithing`
-* `smoker`
-* `cartography_table`
-* `stonecutter`
+* `"generic_9x1"`
+* `"generic_9x2"`
+* `"generic_9x3"`
+* `"generic_9x4"`
+* `"generic_9x5"`
+* `"generic_9x6"`
+* `"generic_3x3"`
+* `"anvil"`
+* `"beacon"`
+* `"blast_furnace"`
+* `"brewing_stand"`
+* `"crafting"`
+* `"enchantment"`
+* `"furnace"`
+* `"grindstone"`
+* `"hopper"`
+* `"lectern"`
+* `"loom"`
+* `"merchant"`
+* `"shulker_box"`
+* `"smithing"`
+* `"smoker"`
+* `"cartography_table"`
+* `"stonecutter"`
 </details>
 
 ## Name (required)
