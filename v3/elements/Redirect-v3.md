@@ -14,7 +14,7 @@ It looks like:
 ```
 
 ## Type (required)
-Specifies the type of the slot element. This should be "Redirect".
+Specifies the type of the slot element. This should be `"Redirect"`.
 
 ## Index (defaults to the index of the next open slot)
 Which slot of the inventory the element should display in. Each slot element in an inventory should have a different index. This is an integer.
@@ -23,12 +23,13 @@ Which slot of the inventory the element should display in. Each slot element in 
 This is the type of gui to redirect to. This is a string. Supports:
 <details>
 <summary>Types</summary>
-* PLAYER - a player's inventory
-* ENDER_CHEST - a player's enderchest
+
+* `"PLAYER"` - a player's inventory
+* `"ENDER_CHEST"` - a player's enderchest
 </details>
 
 ## Name (defaults to the clicking player's UUID)
-This is the UUID of the player who's enderchest or inventory is being redirected to. This is a UUID.
+This is the UUID of the player who's enderchest or inventory is being redirected to. This is a UUID. See [[Common Types v3]].
 
 ## Slot Index (defaults to 0)
 This is the index of the slot in the inventory that is being redirected to. This is an integer.
