@@ -2,7 +2,7 @@
 
 Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories created on demand by the builders that you provide. Action inventory builders are created using the json format. Check out [[Config v3]] for where to place them.
 
-Builders are loaded when a server starts and when the command "/actioninventory reload" is used.
+Builders are loaded when a server starts and when the command `/actioninventory reload` is used.
 
 An action inventory builder looks like:
 ```
@@ -21,30 +21,31 @@ An action inventory builder looks like:
 This controls how the inventory is displayed. This is an identifier of a screen handler type. Vanilla Minecraft has:
 <details>
 <summary>Types</summary>
-* generic_9x1
-* generic_9x2
-* generic_9x3
-* generic_9x4
-* generic_9x5
-* generic_9x6
-* generic_3x3
-* anvil
-* beacon
-* blast_furnace
-* brewing_stand
-* crafting
-* enchantment
-* furnace
-* grindstone
-* hopper
-* lectern
-* loom
-* merchant
-* shulker_box
-* smithing
-* smoker
-* cartography_table
-* stonecutter
+
+* `generic_9x1`
+* `generic_9x2`
+* `generic_9x3`
+* `generic_9x4`
+* `generic_9x5`
+* `generic_9x6`
+* `generic_3x3`
+* `anvil`
+* `beacon`
+* `blast_furnace`
+* `brewing_stand`
+* `crafting`
+* `enchantment`
+* `furnace`
+* `grindstone`
+* `hopper`
+* `lectern`
+* `loom`
+* `merchant`
+* `shulker_box`
+* `smithing`
+* `smoker`
+* `cartography_table`
+* `stonecutter`
 </details>
 
 ## Name (required)
