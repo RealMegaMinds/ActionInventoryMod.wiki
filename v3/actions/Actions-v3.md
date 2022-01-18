@@ -2,7 +2,8 @@
 Actions are what slot elements execute. There are many types of actions:
 <details>
 <summary>Types</summary>
-* [[CloseAction v3]]
+
+* [[CloseGuiAction v3]]
 * [[CommandAction v3]]
 * [[ConsumeAction v3]]
 * [[EmptyAction v3]]
@@ -32,6 +33,7 @@ Actions look like:
 This is the type of the action. This is a string.
 <details>
 <summary>Types</summary>
+
 * CloseGui
 * Command
 * Consume
@@ -52,6 +54,7 @@ When a slot element is clicked, only executes this action if the slot element is
 When a slot element is clicked, only executes this action if the click was of this type. This is a string.
 <details>
 <summary>Types</summary>
+
 * MOUSE_LEFT
 * MOUSE_RIGHT
 * MOUSE_LEFT_SHIFT
@@ -88,6 +91,7 @@ When a slot element is clicked, only executes this action if the click was of th
 When a slot element is clicked, only executes this action if the click was of this action. This is a string.
 <details>
 <summary>Types</summary>
+
 * PICKUP
 * QUICK_MOVE
 * SWAP
@@ -98,4 +102,4 @@ When a slot element is clicked, only executes this action if the click was of th
 </details>
 
 ## Required Gui Name (optional)
-When a slot element is clicked, only executes this action if the slot element is in a gui of this name. This is an identifier (see [[Home v3]] for creation).
+When a slot element is clicked, only executes this action if the slot element is in a gui of this name. This is an identifier. See [[Common Types v3]].
