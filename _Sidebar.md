@@ -4,14 +4,49 @@
 <details open=true>
 <summary>Info</summary>
 
-* [[Home v3]]
-* [[Config v3]]
-* [[Common Types v3]]
-* [[Openers v3]]
-* [[Elements v3]]
-* [[Actions v3]]
-* [[Consumables v3]]
-* [[Examples v3]]
+<ul>
+
+[[Home v3]]
+
+[[Config v3]]
+
+[[Common Types v3]]
+<details>
+<summary>[[Openers v3]]</summary>
+
+* [[ItemOpener v3]]
+* [[EntityOpener v3]]
+* [[BlockOpener v3]]
+</details>
+<details>
+<summary>[[Elements v3]]</summary>
+
+* [[Normal v3]]
+* [[Animated v3]]
+* [[Redirect v3]]
+</details>
+<details>
+<summary>[[Actions v3]]</summary>
+
+* [[CloseGuiAction v3]]
+* [[CommandAction v3]]
+* [[ConsumeAction v3]]
+* [[EmptyAction v3]]
+* [[GiveAction v3]]
+* [[GroupAction v3]]
+* [[MessageAction v3]]
+* [[OpenGuiAction v3]]
+* [[RequirementAction v3]]
+* [[SendPropertyAction v3]]
+* [[SoundAction v3]]
+</details>
+<details>
+<summary>[[Consumables v3]]</summary>
+
+* [[XpConsumable v3]]
+</details>
+[[Examples v3]]
+</ul>
 </details>
 
 # V2
