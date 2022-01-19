@@ -15,7 +15,7 @@ These are objects and look like:
 }
 ```
 
-## Type
+## Type (required)
 This is the type of the consumable. This is a string.
 <details>
 <summary>Types</summary>
@@ -23,5 +23,5 @@ This is the type of the consumable. This is a string.
 * `"Xp"`
 </details>
 
-## Require Full
+## Require Full (defaults to false)
 Whether the full amount needs to be paid at once. (true->nothing is consumed until everything can be, false->will consume as much as possible). Regardless of choice, this consumable is not marked as done until the full amount has been consumed. This is a boolean.
