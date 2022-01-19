@@ -15,7 +15,7 @@ They look like:
 (common fields are specified in [[Actions v3]])
 
 ## Sound (defaults to `"UI_BUTTON_CLICK"`)
-This is the identifier for the sound to emit. See [[Common Types v3]]. You can look [here](https://minecraft.fandom.com/wiki/Sounds.json/Java_Edition_values) for Vanilla Minecraft values.
+This is the identifier for the sound to emit. See [[Common Types v3]]. You can look [here](https://minecraft.fandom.com/wiki/Sounds.json/Java_Edition_values) for Vanilla Minecraft values. For example, `"ambient.basalt_deltas.additions"`.
 
 ## Category (defaults to `"MASTER"`)
 This determines what volume category this sound is in (look at the Sound settings in Minecraft's option menu). This is a string.
