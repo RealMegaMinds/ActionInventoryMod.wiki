@@ -18,4 +18,5 @@ This is the number of xp levels to consume. This is an integer.
 This is the number of raw xp points to consume. This is an integer.
 
 ### Note
-Xp levels are consumed before xp points.
+* Xp levels are consumed before xp points.
+* There should only be a maximum of 1 xp consumable per action inventory slot.
