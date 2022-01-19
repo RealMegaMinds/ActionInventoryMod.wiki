@@ -13,4 +13,4 @@ Use a string for unformatted text. Use an object for formatted text. Visit [here
 
 [[Attribute v3]]
 
-[[ItemStack v3]]
+[[Item Stack v3]]
