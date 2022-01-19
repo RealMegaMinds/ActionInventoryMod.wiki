@@ -11,6 +11,7 @@ These are objects and look like:
 {
   "type": "",
   "requireFull": false
+  ***Other Fields***
 }
 ```
 
