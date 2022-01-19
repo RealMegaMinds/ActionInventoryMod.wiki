@@ -23,4 +23,6 @@ These are the consumables that get consumed. This is an array of objects. See [[
 Whether people only need to pay once (true->pay first time, false->pay every time). This is a boolean.
 
 ## Require Full (defaults to false)
-Whether the full amount needs to be paid at once. (true->nothing is consumed until everything can be, false->will consume as much as possible). Regardless of choice, no actions are executed until the full amount has been consumed. This is a boolean.
+Whether the full amount needs to be paid at once. (true->nothing is consumed until everything can be, false->will consume as much as possible). Regardless of choice, no actions are executed until the full amount has been consumed.  
+This can also be specified per consumable, however if true, all consumables will be set to true as well.  
+This is a boolean.
