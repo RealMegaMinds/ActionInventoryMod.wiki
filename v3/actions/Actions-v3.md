@@ -25,6 +25,8 @@ Actions look like:
   "requiredClickType": "",
   "requiredSlotActionType": "",
   "requiredGuiName": "",
+  "requireShift": false,
+  "requiredRecipe": "",
   ...other fields...
 }
 ```
@@ -103,3 +105,12 @@ When a slot element is clicked, only executes this action if the click was of th
 
 ## Required Gui Name (optional)
 When a slot element is clicked, only executes this action if the slot element is in a gui of this name. This is an identifier. See [[Common Types v3]].
+
+## Require Shift (optional) Added: 3.1
+The action is only executed if the person was holding shift when they clicked. This is a boolean.
+
+## Required Recipe (optional) Added: 3.1
+The action is only executed if the person clicked the specified recipe. This is an identifier. See [[Common Types v3]].
+
+# Note
+Require shift and required recipe are only used for recipe actions in an Action Inventory. Other fields are only used for any click action in an Action Inventory and element actions. None of these fields are used for open and close actions in an Action Inventory.
