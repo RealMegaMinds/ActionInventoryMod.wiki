@@ -5,8 +5,8 @@ They look like:
 ```
 {
   ...common fields...
-  "lootTables": [],    //added 3.1
-  "giveClicked": false //added 3.1
+  "lootTables": [],
+  "giveClicked": false
 }
 ```
 (common fields are specified in [[Actions v3]])
