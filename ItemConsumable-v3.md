@@ -1,4 +1,4 @@
-## Item Consumable
+## Item Consumable (added: 3.1)
 Item consumables consume items.
 
 They look like:
