@@ -29,4 +29,4 @@ This is the type of the opener. This is a string.
 </details>
 
 ## Gui Name (required)
-This is the name of the action inventory builder to use. This is an identifier. See [[Common Types v3]].
+This is the name of the action inventory to open. This is an identifier. See [[Common Types v3]].
