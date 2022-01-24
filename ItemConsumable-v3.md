@@ -28,3 +28,6 @@ This specifies how the tags are checked. This is a string.
 * `"ALL"` true if all of the tags match
 * `"EXACT"` true if all of the tags match and there are no others
 </details>
+
+# Note
+Items must match both the stack and the tags.
