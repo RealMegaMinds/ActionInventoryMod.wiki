@@ -44,6 +44,7 @@
 <summary>[[Consumables v3]]</summary>
 
 * [[XpConsumable v3]]
+* [[ItemConsumable v3]]
 </details>
 [[Examples v3]]
 </ul>
