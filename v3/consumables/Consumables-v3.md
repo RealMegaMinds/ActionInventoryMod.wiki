@@ -4,6 +4,7 @@ Consumables are things that can be consumed by a consume action. These are the t
 <summary>Types</summary>
 
 * [[XpConsumable v3]]
+* [[ItemConsumable v3]] Added: 3.1
 </details>
 
 These are objects and look like:
@@ -21,6 +22,7 @@ This is the type of the consumable. This is a string.
 <summary>Types</summary>
 
 * `"Xp"`
+* `"Item"`
 </details>
 
 ## Require Full (defaults to false)
