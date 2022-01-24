@@ -1,11 +1,11 @@
 ## Also checkout:
 * [[Common Types v3]]
-* [[Config v3]]
+* [[Openers v3]]
 * [[Examples v3]]
 
 ## Action Inventory Builders
 
-Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories created on demand by the builders that you provide. Action inventory builders are created using the json format.
+Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories are created on demand by the builders that you provide. Action inventory builders are created using the json format.
 
 Builders are loaded when a server starts and when the command `/actioninventory reload` is used.
 
