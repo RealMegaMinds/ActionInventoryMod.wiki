@@ -14,3 +14,6 @@ Use a string for unformatted text. Use an object for formatted text. Visit [here
 ## [[Attribute Modifier v3]]
 
 ## [[Item Stack v3]]
+
+## Item Matcher
+This is the exact same as an item stack, except the defaults are all unset. This can be used to check that an item stack has the specified arguments.
