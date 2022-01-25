@@ -17,3 +17,6 @@ Use a string for unformatted text. Use an object for formatted text. Visit [here
 
 ## Item Matcher
 This is the exact same as an item stack, except the defaults are all unset. This can be used to check that an item stack has the specified arguments.
+
+## Block Pos
+This is an object. Looks like: `{"x":0, "y":0, "z":0}`
