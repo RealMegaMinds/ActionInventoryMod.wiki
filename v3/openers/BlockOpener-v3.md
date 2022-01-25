@@ -18,10 +18,10 @@ They look like:
 This is the name of the block. This is an identifier. See [[Common Types v3]].
 
 ## Position (optional)
-This is the position of the block.
+This is the position of the block. This is an block pos. See [[Common Types v3]].
 
 ## Entity Type (optional)
-This is the type of block entity the block must have.
+This is the type of block entity the block must have. This is an identifier. See [[Common Types v3]].
 
 ## Tags (optional)
 These are the tags to check a block for. This is an array of identifiers. See [[Common Types v3]].
