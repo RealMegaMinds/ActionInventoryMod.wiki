@@ -10,7 +10,7 @@ Looks like:
   "customName": {},
   "lore": [],
   "color": 0,
-  "enchantments": [],
+  "enchantments": {},
   "hideFlags": [],
   "attributes": []
 }
