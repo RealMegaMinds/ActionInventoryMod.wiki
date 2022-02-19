@@ -6,7 +6,7 @@ Looks like:
   "item": "",
   "count": 0,
   "damage": 0,
-  "customNbt": {},
+  "customNbt": "",
   "customName": {},
   "lore": [],
   "color": 0,
