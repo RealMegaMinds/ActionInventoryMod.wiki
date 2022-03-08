@@ -25,8 +25,8 @@ This specifies how the tags are checked. This is a string.
 
 * `"ANY"` true if any tags match
 * `"NONE"` true if none of the tags match
-* `"ALL"` true if all of the tags match
-* `"EXACT"` true if all of the tags match and there are no others
+* `"ALL"` true if the item has all of the tags
+* `"EXACT"` true if the item has all of the tags and no others
 </details>
 
 # Note
