@@ -23,8 +23,8 @@ This specifies how the tags are checked. This is a string.
 <details>
 <summary>Options</summary>
 
-* `"ANY"` true if any tags match
-* `"NONE"` true if none of the tags match
+* `"ANY"` true if the item has any of the tags
+* `"NONE"` true if the item has none of the tags
 * `"ALL"` true if the item has all of the tags
 * `"EXACT"` true if the item has all of the tags and no others
 </details>
