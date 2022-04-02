@@ -8,7 +8,7 @@
 
 [[Home v3]]
 
-[[Config v3]]
+[[Data Packs v3]]
 
 [[Common Types v3]]
 <details>
