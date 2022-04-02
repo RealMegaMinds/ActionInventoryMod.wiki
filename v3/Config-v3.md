@@ -1,4 +1,4 @@
-## Action Inventory Config
+## ~~Action Inventory Config~~ Removed 3.2 See [[Data Packs V3]]
 Action inventory mod has some configuration options which can be specified in the `actioninventory.conf` file.
 
 #### Quick Note on Paths
