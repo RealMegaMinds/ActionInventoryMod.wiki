@@ -11,6 +11,8 @@
 [[Data Packs v3]]
 
 [[Common Types v3]]
+
+[[Commands v3]]
 <details>
 <summary>[[Openers v3]]</summary>
 
