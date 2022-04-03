@@ -1,4 +1,4 @@
-## Data Packs
+# Data Packs
 For general data pack information you can look [here](https://minecraft.fandom.com/wiki/Data_pack) and [here](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack).
 
 ActionInventory mod uses data packs to locate what inventories and openers to load.  
