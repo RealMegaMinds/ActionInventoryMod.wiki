@@ -21,7 +21,8 @@ An action inventory builder looks like:
   "openAction": {},
   "closeAction": {},
   "anyClickAction": {},
-  "recipeAction": {}
+  "recipeAction": {},
+  "chained": false
 }
 ```
 
@@ -83,3 +84,6 @@ This is an action that gets executed whenever a slot in an Action Inventory is c
 
 ## Recipe Action (defaults to no action) Added: 3.1
 This is an action that gets executed when a recipe in the recipe book is clicked. See [[Actions v3]].
+
+## Chained (defaults to false) Added: 3.2
+Whether the previous ActionInventory should be opened when this inventory is closed. This only matters if this inventory was opened by another ActionInventory. This is a boolean.
