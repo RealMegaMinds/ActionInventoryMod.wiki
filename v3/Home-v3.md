@@ -5,7 +5,7 @@
 
 ## Action Inventory Builders
 
-Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories are created on demand by the builders that you provide. Action inventory builders are created using the json format.
+Sgui uses GuiBuilders to create guis. Action inventories are special guis. Action inventories are created on demand by the builders that you provide. Action inventory builders are created using the json format. The json files are put in datapacks. See [[Data Packs v3]].
 
 Builders are loaded when a server starts and when the command `/actioninventory reload` is used.
 
