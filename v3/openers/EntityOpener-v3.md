@@ -20,4 +20,4 @@ This is an entity predicate that clicked entities must match. This is an object 
 See [here](https://minecraft.fandom.com/wiki/Predicate) for general info on predicates. You can also go [here](https://misode.github.io/predicate/) for creating them.
 
 # Note
-Players must match both the selector and the predicate.
+Entities must match both the selector and the predicate.
