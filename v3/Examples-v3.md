@@ -42,3 +42,7 @@
 }
 ```
 </details>
+
+## Data Pack
+[Example Pack.zip](https://github.com/RealMegaMinds/ActionInventoryMod/files/11138213/Example.Pack.zip)  
+(pack_format may need to be changed depending on Minecraft version)
