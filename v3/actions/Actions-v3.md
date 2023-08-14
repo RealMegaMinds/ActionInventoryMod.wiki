@@ -3,6 +3,7 @@ Actions are what slot elements execute. There are many types of actions:
 <details>
 <summary>Types</summary>
 
+* [[AnvilStoreAction v3]] (since 3.6.0)
 * [[CloseGuiAction v3]]
 * [[CommandAction v3]]
 * [[ConsumeAction v3]]
@@ -36,6 +37,7 @@ This is the type of the action. This is a string.
 <details>
 <summary>Types</summary>
 
+* `"AnvilStore"`
 * `"CloseGui"`
 * `"Command"`
 * `"Consume"`
