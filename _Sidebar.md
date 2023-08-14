@@ -30,6 +30,7 @@
 <details>
 <summary>[[Actions v3]]</summary>
 
+* [[AnvilStoreAction v3]]
 * [[CloseGuiAction v3]]
 * [[CommandAction v3]]
 * [[ConsumeAction v3]]
