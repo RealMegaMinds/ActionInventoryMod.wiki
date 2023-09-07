@@ -4,13 +4,13 @@ All commands are prefixed by `/actioninventory`.
 ## list
 Lists all loaded ActionInventories.
 
-## open <targets> <guiName> [silent]
+## open \<targets\> \<guiName\> [silent]
 Opens the ActionInventory specified by `guiName` for all players specified by `targets`. If `silent` is true, no command feedback is given.
 
-## load (opener|inventory) <path> [override]
+## load (opener|inventory) \<path\> [override]
 Loads the ActionInventory or Opener at the location given by `path`. If `override` is true, no error will be given for ActionInventories with the same name and the previous ActionInventory will be removed.
 
-## remove <guiName>
+## remove \<guiName\>
 Unloads the ActionInventory specified by `guiName`.
 
 ### Note
