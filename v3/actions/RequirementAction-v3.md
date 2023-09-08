@@ -6,7 +6,8 @@ They look like:
 {
   ...common fields...
   "entitySelector": "",
-  "entityPredicate" {}
+  "entityPredicate": {},
+  "opLevel": 0
 }
 ```
 (common fields are specified in [[Actions v3]])
@@ -18,6 +19,9 @@ See [here](https://minecraft.fandom.com/wiki/Target_selectors#Target_selector_ar
 ## Entity Predicate (default matches all) Added: 3.1
 This is an entity predicate that a player must match. This is an object or array.  
 See [here](https://minecraft.fandom.com/wiki/Predicate) for general info on predicates. You can also go [here](https://misode.github.io/predicate/) for creating them.
+
+## Op Level (default 0) Added: 3.7.0
+This is the minimum op level a player must have. This is an integer.
 
 # Note
 Players must match both the selector and the predicate.
