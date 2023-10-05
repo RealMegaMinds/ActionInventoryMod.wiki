@@ -74,10 +74,10 @@ Whether the player is able to move things in their inventory. This is automatica
 These are the elements of the inventory. These are what actually do stuff. This is an array of objects. See [[Elements v3]].
 
 ## Open Action (defaults to no action) Added: 3.1
-This is an action that gets executed when an Action Inventory is opened. See [[Actions v3]].
+This is an action that gets executed when (right before) an Action Inventory is opened. See [[Actions v3]].
 
 ## Close Action (defaults to no action) Added: 3.1
-This is an action that gets executed when an Action Inventory is closed. See [[Actions v3]].
+This is an action that gets executed when (right after) an Action Inventory is closed. See [[Actions v3]].
 
 ## Any Click Action (defaults to no action) Added: 3.1
 This is an action that gets executed whenever a slot in an Action Inventory is clicked. See [[Actions v3]].  
