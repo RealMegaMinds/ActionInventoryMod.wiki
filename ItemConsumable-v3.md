@@ -6,6 +6,7 @@ They look like:
 {
   ...common fields...
   "stack": {},
+  "amount": 0,
   "tags": [],
   "tagOption": ""
 }
@@ -14,6 +15,9 @@ They look like:
 
 ## Stack (default accepts any item)
 This is the item stack that player items are checked against. This is an item stack matcher. See [[Common Types v3]].
+
+## Amount (defaults to 0)
+This is the amount of items to take.
 
 ## Tags (defaults to none)
 These are the tags to check an item stack for. This is an array of identifiers. See [[Common Types v3]].
